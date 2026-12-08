@@ -424,3 +424,8 @@ figcaption, blockquote footer { margin-top: .65rem; }
 #contador-fotos {
   font-variant-numeric: tabular-nums;
 }
+@media (max-width: 760px) {
+  #inicio img {
+    object-fit: contain;
+  }
+}
